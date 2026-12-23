@@ -1,0 +1,50 @@
+{
+  "acquired_at": "2026-12-22T05:10:29.015375+00:00",
+  "network_probes": [
+    {
+      "name": "trb_tn_official",
+      "category": "syllabus",
+      "url": "https://trb.tn.gov.in/",
+      "ok": false,
+      "error": "Skipped network probe (offline fallback mode)"
+    },
+    {
+      "name": "tntextbooks_samacheer",
+      "category": "textbooks",
+      "url": "https://www.tntextbooks.in/p/school-books.html",
+      "ok": false,
+      "error": "Skipped network probe (offline fallback mode)"
+    },
+    {
+      "name": "tamilaruvi_tntet",
+      "category": "past_papers",
+      "url": "https://www.tamilaruvi.in/p/tntet-previous-year-question-papers.html",
+      "ok": false,
+      "error": "Skipped network probe (offline fallback mode)"
+    },
+    {
+      "name": "prepp_tntet_paper2",
+      "category": "past_papers",
+      "url": "https://prepp.in/tntet-exam/practice-papers",
+      "ok": false,
+      "error": "Skipped network probe (offline fallback mode)"
+    },
+    {
+      "name": "testbook_tntet",
+      "category": "past_papers",
+      "url": "https://testbook.com/tntet/previous-year-papers",
+      "ok": false,
+      "error": "Skipped network probe (offline fallback mode)"
+    }
+  ],
+  "local_pdfs_processed": [],
+  "fallback_activated": true,
+  "structured_curriculum_sources": {
+    "past_paper_shifts": 20,
+    "cdp_units": 10,
+    "science_chapters": 59,
+    "maths_chapters": 34,
+    "tamil_chapters": 32,
+    "english_chapters": 16
+  }
+}

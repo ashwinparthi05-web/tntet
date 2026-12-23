@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+
+@layer base {
+  body {
+    font-family: 'Inter', 'Noto Sans Tamil', system-ui, -apple-system, sans-serif;
+    background-color: #f0ebf8;
+  }
+}
+
+.tamil-text {
+  font-family: 'Noto Sans Tamil', 'Inter', system-ui, sans-serif;
+  line-height: 1.65;
+}
+
+.katex {
+  font-size: 1.04em;
+}
